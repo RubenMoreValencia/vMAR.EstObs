@@ -1,0 +1,10 @@
+requirement,formal_source,implementation,evidence,state
+EST-H01-01,Plan Maestro D07 and CT01,API dimensions nx nu ny,tests/test_estobs.c,mapped
+EST-H01-02,Plan Maestro MP-F8 and DEH H10,discrete state and covariance prediction,src/estobs.c; tests/test_estobs.c,mapped
+EST-H01-03,DEH section 11 EstObs responsibility,innovation S and Cholesky gain,src/estobs.c; docs/ORACLES.md,mapped
+EST-H01-04,Plan Maestro D07 uncertainty/covariance,Joseph covariance update,src/estobs.c; tests/test_estobs.c,mapped
+EST-H01-05,Plan Maestro D05/D07 observability,finite-horizon observability matrix SVD and threshold,src/estobs.c; tests/test_estobs.c,mapped
+EST-H01-06,DEH H01-H03 and API contract,finite validation alias checks and atomic outputs,src/estobs.c; tests/test_estobs.c,mapped
+EST-H01-07,DEH NumAlg boundary and no duplication,NumAlg pinned algebra and caller-owned workspace,docs/dependencies.lock; CMakeLists.txt,mapped
+EST-H01-MACOS,local acceptance plan,configure build CTest sanitizer install consumer,docs/RESULTADOS_H01_MACOS.md,reported PASS 2026-12-14
+EST-H01-R,independent numerical oracle,R base reference,reference/run_in_RStudio_ESTOBS_H01.R,reported PASS 2026-12-14

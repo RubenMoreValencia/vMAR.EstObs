@@ -1,0 +1,16 @@
+# ESTOBS-H01 dependency lock. Candidate provenance is not a release claim.
+provider=vMAR.NumAlg
+version_candidate=1.3.0
+commit=3f358526315363b17569ae3a00ba37a810f92695
+target=vmar::vmar_numalg
+required_operations=vmar_na_gemv,vmar_na_gemm,vmar_na_transpose,vmar_na_add_mat,vmar_na_add_vec,vmar_na_sub_vec,vmar_nab_cholesky,vmar_nab_cholesky_solve,vmar_nac_svd,vmar_nac_rank
+source_status=candidate_revision_verified_in_project_source_and_GitHub
+acceptance_status=NumAlg-1.3.0-candidate; not promoted to release by EstObs
+replacement_policy=no_HEAD_substitution; no automatic update
+
+# Optional at consumer level; not linked by ESTOBS-H01:
+optional=vMAR.Signal
+optional_use=preprocessed observation stream when required by a documented task
+
+# No H01 build dependency on vMAR, EQUDIF, GeoAlgSpa, CinEstArt, DinDifMBody,
+# Opt, CtrlMov, Hybrid, IdentSys, PlanTray, ML, or specialized engines.

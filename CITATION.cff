@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Candidato de trabajo no publicado; no cite como versión publicada."
+title: "vMAR.EstObs"
+type: software
+authors:
+  - family-names: "More Valencia"
+    given-names: "Rubén Alexander"
+    affiliation: "Universidad Nacional de Piura"
+version: "0.1.0"
+license: MIT
